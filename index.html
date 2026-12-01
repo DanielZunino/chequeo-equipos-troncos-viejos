@@ -407,7 +407,7 @@ const ini = n => String(n || '').split(/\s+/).filter(Boolean).slice(0, 2).map(w 
 const nB = () => bloques().length;
 const pasoResumen = () => 3 + nB(), pasoReporte = () => 4 + nB(), pasoFin = () => 5 + nB();
 // Llamadas al servidor (Apps Script, sin necesidad de cuenta Google)
-const SCRIPT_URL = 'PENDIENTE_URL_DEL_SERVIDOR';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwkvIyxXWuBjO2TmdJWKBHWgKLo-kufRFLMHc0wvuWJoCyBgmVuoeOJMhiSLEevEpEO/exec';
 const RUTAS = { apiInicio: () => ({ api: 'inicio' }), apiOperador: id => ({ api: 'operador', id }), apiEquipo: p => ({ api: 'equipo', p }) };
 async function api(fn, arg) {
   let r;
